@@ -1,0 +1,344 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+    <meta charset="UTF-8">
+    <title>Prag Crimelife – Regelwerk</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <style>
+        * {
+            box-sizing: border-box;
+            margin: 0;
+            padding: 0;
+        }
+
+        body {
+            font-family: Arial, sans-serif;
+            background-color: #050505;
+            color: #f5f5f5;
+            line-height: 1.5;
+        }
+
+        header {
+            padding: 20px;
+            text-align: center;
+            background: #000;
+            border-bottom: 1px solid #333;
+        }
+
+        header h1 {
+            font-size: 28px;
+            letter-spacing: 1px;
+        }
+
+        nav {
+            position: sticky;
+            top: 0;
+            background: rgba(10,10,10,0.96);
+            border-bottom: 1px solid #333;
+            z-index: 10;
+        }
+
+        nav ul {
+            display: flex;
+            list-style: none;
+            max-width: 1100px;
+            margin: 0 auto;
+            padding: 10px 16px;
+            gap: 16px;
+            flex-wrap: wrap;
+        }
+
+        nav a {
+            color: #f5f5f5;
+            text-decoration: none;
+            padding: 6px 10px;
+            border-radius: 4px;
+            font-size: 14px;
+        }
+
+        nav a:hover {
+            background: #222;
+        }
+
+        main {
+            max-width: 1100px;
+            margin: 20px auto 40px auto;
+            padding: 0 16px;
+        }
+
+        h2 {
+            font-size: 24px;
+            margin: 32px 0 12px 0;
+            text-transform: uppercase;
+        }
+
+        h3 {
+            font-size: 18px;
+            margin: 18px 0 6px 0;
+        }
+
+        section {
+            margin-bottom: 32px;
+        }
+
+        .rule-list {
+            margin-left: 16px;
+            margin-top: 4px;
+        }
+
+        .rule-list li {
+            margin-bottom: 4px;
+        }
+
+        .subnote {
+            font-size: 13px;
+            color: #bbbbbb;
+        }
+
+        hr {
+            border: none;
+            border-top: 1px solid #333;
+            margin: 28px 0;
+        }
+
+        @media (max-width: 600px) {
+            header h1 {
+                font-size: 20px;
+            }
+            nav ul {
+                gap: 8px;
+            }
+            nav a {
+                font-size: 13px;
+            }
+        }
+    </style>
+</head>
+<body>
+
+<header>
+    <h1>Dein Servername – Regelwerk</h1>
+    <p class="subnote">Gültig für Discord und Ingame</p>
+</header>
+
+<nav>
+    <ul>
+        <li><a href="#discord-regeln">Discord</a></li>
+        <li><a href="#ingame-regeln">Ingame</a></li>
+        <li><a href="#support-regeln">Support</a></li>
+        <li><a href="#trolling-regeln">Trolling / Baiting</a></li>
+        <li><a href="#blacklist-woerter">Blacklist</a></li>
+        <li><a href="#fraktions-regeln">Fraktionen</a></li>
+        <li><a href="#gangwar-regeln">Gangwar</a></li>
+    </ul>
+</nav>
+
+<main>
+
+    <!-- DISCORD -->
+    <section id="discord-regeln">
+        <h2>Discord-Regelwerk</h2>
+
+        <h3>1. Allgemeines Verhalten</h3>
+        <ul class="rule-list">
+            <li>Verhalte dich respektvoll, kein toxisches Verhalten.</li>
+            <li>Beleidigungen, Drohungen und Provozieren sind untersagt.</li>
+            <li>Spam, Flooden und Stören von Channels ist verboten.</li>
+            <li>Teammitglieder werden nicht beleidigt oder angegangen.</li>
+            <li>Konstruktive Kritik ist erlaubt, persönliche Angriffe nicht.</li>
+        </ul>
+
+        <h3>2. Werbung und Identität</h3>
+        <ul class="rule-list">
+            <li>Eigen- und Fremdwerbung ist ohne Erlaubnis untersagt.</li>
+            <li>Unangebrachte Steam/FiveM-/Discord-Namen müssen geändert werden.</li>
+            <li>Das Ausgeben als Teammitglied oder Fraktionsmitglied ist verboten.</li>
+        </ul>
+
+        <h3>3. Aufnahmen und Beweise</h3>
+        <ul class="rule-list">
+            <li>Bei bestehender Aufnahmepflicht muss die Spielzeit lückenlos aufgezeichnet werden.</li>
+            <li>Beweismaterial darf nicht manipuliert oder aus dem Zusammenhang gerissen werden.</li>
+        </ul>
+    </section>
+
+    <hr>
+
+    <!-- INGAME -->
+    <section id="ingame-regeln">
+        <h2>Ingame-Regelwerk</h2>
+
+        <h3>2.1 Schusscall</h3>
+        <ul class="rule-list">
+            <li>Vor dem Schießen muss ein klarer Schusscall gegeben werden.</li>
+            <li>Der Gegner muss den Call wahrnehmen können.</li>
+            <li>Schießen ohne Schusscall wird als RDM gewertet.</li>
+            <li>Der genaue Wortlaut ist egal, Hauptsache eindeutig.</li>
+            <li>Ein Schusscall gilt 2 Minuten, Reaktionszeit mindestens 2 Sekunden.</li>
+        </ul>
+
+        <h3>2.2 Grounding</h3>
+        <ul class="rule-list">
+            <li>Grounding ist verboten.</li>
+            <li>Wer an einem aktiven Schusscall beteiligt ist, muss im Sichtfeld der gegnerischen Partei bleiben.</li>
+        </ul>
+
+        <h3>2.3 Gruppierungen und Kleidung</h3>
+        <ul class="rule-list">
+            <li>Zivilisten dürfen in maximal 3er-Gruppen agieren.</li>
+            <li>An bestimmten Orten (z. B. Observatorium, Hafen, Sandy Airport, Cayo Perico, MD) sind nur 2er-Gruppen erlaubt.</li>
+            <li>Es müssen mindestens drei Erkennungsmerkmale getragen werden (z. B. Torso, Hose, Maske).</li>
+            <li>Calliou-Outfits und ähnliche Troll-Outfits sind nicht erlaubt.</li>
+            <li>Jeder Spieler muss einen eigenen, individuellen Charakter erstellen.</li>
+        </ul>
+
+        <h3>2.4 Fraktionsbezug</h3>
+        <ul class="rule-list">
+            <li>Das Tragen von Fraktionskleidung oder -westen ohne Zugehörigkeit ist verboten.</li>
+            <li>Mit Betreten eines fremden Hood-/Fraktionsgeländes erhält die Fraktion einen automatischen Schusscall.</li>
+        </ul>
+
+        <h3>2.5 Dritt-Partei-Regel</h3>
+        <ul class="rule-list">
+            <li>Wer keinen Bezug zu einer Situation hat, mischt sich nicht ein.</li>
+            <li>Einmischen in fremde Konflikte gilt als Dritt-Partei und ist untersagt.</li>
+        </ul>
+
+        <h3>2.6 Multicalling</h3>
+        <ul class="rule-list">
+            <li>Mehreren unabhängigen Spielern gleichzeitig einen Schusscall zu geben (Multicalling) ist verboten.</li>
+        </ul>
+
+        <h3>2.7 Safezones</h3>
+        <ul class="rule-list">
+            <li>Flüchten in Safezones ist verboten.</li>
+            <li>Camping in oder direkt an Safezones ist untersagt.</li>
+            <li>Auch von außerhalb aus Safezones heraus zu kämpfen ist nicht gestattet.</li>
+            <li>Safezones sind u. a. grün markierte Kreise und Bewerbungsbereiche.</li>
+        </ul>
+
+        <h3>2.8 Hände oben</h3>
+        <ul class="rule-list">
+            <li>Wer die Hände oben hat, darf nicht gecallt oder beschossen werden.</li>
+        </ul>
+    </section>
+
+    <hr>
+
+    <!-- SUPPORT -->
+    <section id="support-regeln">
+        <h2>Support-Regelwerk</h2>
+
+        <h3>3.0 Beweise</h3>
+        <ul class="rule-list">
+            <li>Regelverstöße müssen mit Videobeweis gemeldet werden.</li>
+            <li>Der Videobeweis muss die gesamte relevante Situation sowie Ton enthalten.</li>
+        </ul>
+
+        <h3>3.1 Supportgespräche</h3>
+        <ul class="rule-list">
+            <li>Supportgespräche dürfen nicht ohne Erlaubnis aufgenommen oder gestreamt werden.</li>
+            <li>Ausnahme nur mit ausdrücklicher Genehmigung des High-Teams oder wenn das Gespräch selbst Beweis ist.</li>
+        </ul>
+
+        <h3>3.2 Entscheidungen</h3>
+        <ul class="rule-list">
+            <li>Der zuständige Supporter entscheidet über den Fall.</li>
+            <li>Über das Ticketsystem im Discord kann Widerspruch eingelegt werden.</li>
+        </ul>
+
+        <h3>3.3 Fraktionsfälle</h3>
+        <ul class="rule-list">
+            <li>Bei Supportfällen mit Fraktionen muss die Fraktionsleitung (und falls nötig die Verwaltung) in den Support kommen.</li>
+            <li>Clips und Beweise sind vorbereitet mitzubringen.</li>
+        </ul>
+
+        <h3>3.4 Kontakt zum Team</h3>
+        <ul class="rule-list">
+            <li>Teammitglieder werden nicht privat für Support angeschrieben.</li>
+            <li>Support läuft ausschließlich über den offiziellen Discord und das Ticketsystem.</li>
+        </ul>
+    </section>
+
+    <hr>
+
+    <!-- TROLLING / BAITING -->
+    <section id="trolling-regeln">
+        <h2>Trolling / Baiting Regelwerk</h2>
+
+        <h3>4.1 Provokation</h3>
+        <ul class="rule-list">
+            <li>Bewusstes und unbegründetes Provozieren von Spielern oder Fraktionen ist verboten.</li>
+        </ul>
+
+        <h3>4.2 Namen</h3>
+        <ul class="rule-list">
+            <li>Unangebrachte Steam-/FiveM-/Discord-Namen können geändert oder gesperrt werden.</li>
+        </ul>
+
+        <h3>4.3 Fake-Mitgliedschaft</h3>
+        <ul class="rule-list">
+            <li>Sich als Fraktionsmitglied auszugeben, obwohl man es nicht ist, ist strikt untersagt.</li>
+        </ul>
+    </section>
+
+    <hr>
+
+    <!-- BLACKLIST -->
+    <section id="blacklist-woerter">
+        <h2>Blacklisted Wörter</h2>
+
+        <ul class="rule-list">
+            <li>Schwer beleidigende, erniedrigende oder herabwürdigende Ausdrücke sind verboten.</li>
+            <li>Sexistische, rassistische, homophobe oder allgemein diskriminierende Formulierungen sind untersagt.</li>
+            <li>Angriffe auf andere wegen Geschlecht, Herkunft, Sexualität, Religion oder persönlicher Merkmale sind nicht erlaubt.</li>
+            <li>Beleidigungen in anderen Sprachen oder TOS-Umgehungen fallen ebenfalls darunter.</li>
+        </ul>
+    </section>
+
+    <hr>
+
+    <!-- FRAKTIONEN -->
+    <section id="fraktions-regeln">
+        <h2>Fraktionsregelwerk</h2>
+
+        <h3>Allgemeines</h3>
+        <ul class="rule-list">
+            <li>Maximal 25 Mitglieder pro Fraktion, mindestens 10 aktive Spieler.</li>
+            <li>Jede Fraktion benötigt mindestens zwei klare Erkennungsmerkmale.</li>
+            <li>Bewerbungsphasen finden bis zu dreimal täglich statt (abhängig vom Serverkonzept).</li>
+            <li>Regelverstöße von zwei oder mehr Fraktionsmitgliedern können Strafen für die gesamte Fraktion nach sich ziehen.</li>
+            <li>Maximal 3 Verwarnungen, diese verfallen nach 7 Tagen.</li>
+            <li>Maximal 3 Leader, nur ein Leaderwechsel innerhalb eines Zeitraums erlaubt.</li>
+            <li>Report-Clips dürfen maximal 24 Stunden alt sein.</li>
+            <li>Support-Flucht ins Lager ist verboten.</li>
+            <li>Maximal 3 Gangwar-Punkte gleichzeitig.</li>
+            <li>Den Kampf absichtlich zu verlassen ist verboten.</li>
+            <li>Server-Regeln gelten vollumfänglich auch im Gangwar.</li>
+        </ul>
+    </section>
+
+    <hr>
+
+    <!-- GANGWAR -->
+    <section id="gangwar-regeln">
+        <h2>Gangwar-Regeln</h2>
+
+        <ul class="rule-list">
+            <li>Zone betreten bedeutet, dass man in der Zone bleibt (kein ständiges Rein/Raus).</li>
+            <li>Dächer- und Spawncamping sind verboten.</li>
+            <li>Der Verteidiger muss anfahren.</li>
+            <li>Mauerbruch ist nur erlaubt, wenn sich dahinter keine Person befindet.</li>
+            <li>Keine Nahkampfwaffen.</li>
+            <li>Left- oder Right-Peeks maximal 3 Sekunden.</li>
+            <li>Keine Kills außerhalb der Gangwar-Zone.</li>
+            <li>Gegner dürfen nicht absichtlich gerammt oder überfahren werden.</li>
+            <li>Teilnahme am laufenden Gangwar ist Pflicht, kein grundloses Quitten.</li>
+            <li>Beleidigungen sind strikt untersagt.</li>
+        </ul>
+    </section>
+
+</main>
+
+</body>
+</html>
